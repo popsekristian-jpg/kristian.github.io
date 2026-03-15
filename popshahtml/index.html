@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <title>Dolce Emozione - Pasticceria Artigianale</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Playfair+Display:400,600,700">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+
+    body,h1,h2,h3,h4,h5,h6 {
+      font-family: "Lato", sans-serif;
+    }
+
+    /*TITOLI  */
+    .titolo-elegante {
+      font-family: "Playfair Display", serif !important;
+      font-weight: 700;
+      letter-spacing: 1px;
+      font-size: 46px;
+      color: #4b2e2e;
+    }
+
+    .titolo-sezione {
+      font-family: "Playfair Display", serif !important;
+      font-weight: 600;
+      font-size: 38px;
+      color: #4b2e2e;
+    }
+
+    body, html {
+      height: 100%;
+      color: #777;
+      line-height: 1.8;
+      scroll-behavior: smooth;
+    }
+
+    /* NAVBAR STYLE  */
+    .navbar-logo {
+      height: 32px;
+      width: 32px;
+      object-fit: contain;
+      vertical-align: middle;
+    }
+
+    .w3-bar .w3-button {
+      font-family: "Sofia", cursive !important;
+      font-size: 17px;
+      letter-spacing: 0.5px;
+      padding: 12px 16px !important;
+      position: relative;
+    }
+
+    /* Hover underline animation */
+    .w3-bar .w3-button:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 4px;
+      width: 0%;
+      height: 2px;
+      background: brown;
+      transition: width 0.3s ease;
+    }
+
+    .w3-bar .w3-button:hover:after {
+      width: 100%;
+    }
+
+    .w3-bar .active:after {
+      width: 100%;
+    }
+
+    /* Parallax backgrounds */
+    .bgimg-1, .bgimg-2 {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .bgimg-1 {
+      background-image: url('355_z_Cover_1.jpg');
+      min-height: 100%;
+    }
+
+    .bgimg-2 {
+      background-image: url('princ.png');
+      min-height: 100%;
+    }
+
+    .w3-display-middle span, .w3-display-right span {
+      font-family: Sofia, cursive;
+      color: brown;
+      background-color: rgb(255, 255, 255);
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="w3-top">
+  <div class="w3-bar w3-sand w3-card">
+
+    <a href="index.html" class="w3-bar-item w3-button w3-left" style="padding:6px 10px;">
+      <img src="e182b6bd-f54f-43d8-961f-a6fe7faa63ee.png" class="navbar-logo">
+    </a>
+
+    <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right"
+       href="javascript:void(0)" onclick="myFunction()" title="Apri menu" style="padding:10px;">
+      <i class="fa fa-bars"></i>
+    </a>
+
+    <div class="w3-right w3-hide-small">
+      <a href="index.html" class="w3-bar-item w3-button active">Home</a>
+      <a href="prodotti.html" class="w3-bar-item w3-button">Prodotti e Servizi</a>
+      <a href="chisiamo.html" class="w3-bar-item w3-button">Chi Siamo</a>
+      <a href="contatti.html" class="w3-bar-item w3-button">Contatti</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- NAVBAR MOBILE -->
+<div id="navDemo" class="w3-bar-block w3-sand w3-hide w3-hide-large w3-hide-medium w3-top" style="margin-top:46px">
+  <a href="index.html" class="w3-bar-item w3-button">Home</a>
+  <a href="prodotti.html" class="w3-bar-item w3-button">Prodotti e Servizi</a>
+  <a href="chisiamo.html" class="w3-bar-item w3-button">Chi Siamo</a>
+  <a href="contatti.html" class="w3-bar-item w3-button">Contatti</a>
+</div>
+
+<!-- Prima sezione parallax -->
+<div class="bgimg-1 w3-display-container w3-opacity-min" id="home">
+  <div class="w3-display-middle" style="white-space:nowrap;">
+    <span class="w3-center w3-padding-large w3-xlarge w3-wide w3-animate-opacity">
+      <span class="w3-hide-small "></span>Dolce Emozione SRL
+    </span>
+  </div>
+</div>
+
+<!-- Seconda sezione parallax -->
+<div class="bgimg-2 w3-display-container w3-opacity-min">
+  <div class="w3-display-right w3-padding-large" style="text-align:right;">
+    <div class=" w3-padding-32 w3-round-large w3-animate-opacity" style="max-width:500px;">
+      <h3 class="titolo-elegante">I NOSTRI PRODOTTI</h3>
+
+      <p class="w3-small" style="color:black; font-size:35px;">
+        Lasciati conquistare dalla bontà delle nostre creazioni artigianali:
+        biscotti fragranti, torte morbide e dolci tradizionali preparati con ingredienti genuini.
+      </p>
+
+      <a href="prodotti.html" class="w3-button w3-brown w3-round-large w3-small w3-hover-opacity">
+        Scopri di più
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- SEZ CHI SIAMO -->
+<div class="w3-sand" style="padding-top:60px; padding-bottom:60px;">
+
+  <div class="w3-content w3-container" style="text-align:center;">
+
+    <h3 class="titolo-sezione">CHI SIAMO</h3>
+    <p class="w3-center"><em>La nostra storia, la nostra passione.</em></p>
+
+    <p style="max-width:800px; margin:auto;">
+      La nostra pasticceria nasce dall'amore per le cose buone, genuine e fatte con cura.
+      Ogni giorno lavoriamo con passione per creare dolci che trasmettano emozioni,
+      proprio come suggerisce il nostro nome.
+    </p>
+
+    <div style="margin-top:20px;">
+      <a href="chisiamo.html" class="w3-button w3-brown w3-round-large w3-hover-opacity">
+        Scopri di più
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<img src="pizda.png" class="w3-image w3-greyscale-min" style="width:100%">
+
+<!-- SEZ CONTATTI -->
+<div class="w3-sand" style="padding-top:60px; padding-bottom:60px;">
+
+  <div class="w3-content w3-container" style="text-align:center;">
+
+    <h3 class="titolo-sezione">CONTATTACI</h3>
+
+    <p style="max-width:800px; margin:auto;">
+      Hai voglia di una torta personalizzata o desideri scoprire di più sulle nostre creazioni artigianali?
+      Siamo sempre felici di ascoltare le tue richieste e di aiutarti a scegliere il dolce perfetto per ogni occasione.
+    </p>
+
+    <div style="margin-top:20px;">
+      <a href="contatti.html" class="w3-button w3-brown w3-round-large w3-hover-opacity">
+        Clicca qui per sapere di più
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<footer class="w3-center w3-brown w3-padding-64">
+
+  <a href="#home" class="w3-button w3-light-grey">
+    <i class="fa fa-arrow-up w3-margin-right"></i>Torna su
+  </a>
+
+  <div class="w3-xlarge w3-section">
+    <i class="fa fa-facebook-official w3-hover-opacity"></i>
+    <i class="fa fa-instagram w3-hover-opacity"></i>
+    <i class="fa fa-snapchat w3-hover-opacity"></i>
+    <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+    <i class="fa fa-twitter w3-hover-opacity"></i>
+    <i class="fa fa-linkedin w3-hover-opacity"></i>
+  </div>
+
+</footer>
+
+<script>
+  function myFunction() {
+    var x = document.getElementById("navDemo");
+    if (x.className.indexOf("w3-show") == -1) {
+      x.className += " w3-show";
+    } else {
+      x.className = x.className.replace(" w3-show", "");
+    }
+  }
+</script>
+
+</body>
+</html>

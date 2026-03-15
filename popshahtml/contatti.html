@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contatti - Dolce Emozione</title>
+
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+    body,h1,h2,h3,h4,h5,h6 {
+      font-family: "Lato", sans-serif;
+    }
+    body, html {
+      height: 100%;
+      color: #777;
+      line-height: 1.8;
+      scroll-behavior: smooth;
+    }
+
+    /* NAVBAR  */
+    .navbar-logo {
+      height: 32px;
+      width: 32px;
+      object-fit: contain;
+      vertical-align: middle;
+    }
+
+    .w3-bar .w3-button {
+      font-family: "Sofia", cursive !important;
+      font-size: 17px;
+      letter-spacing: 0.5px;
+      padding: 12px 16px !important;
+      position: relative;
+    }
+
+    /* Hover underline animation */
+    .w3-bar .w3-button:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 4px;
+      width: 0%;
+      height: 2px;
+      background: brown;
+      transition: width 0.3s ease;
+    }
+
+    .w3-bar .w3-button:hover:after {
+      width: 100%;
+    }
+
+   /* Active underline */
+.w3-bar .active:after {
+  width: 100% !important;
+}
+
+    /* Titoli  */
+    .titolo-sezione {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body id="top">
+
+<!-- NAVBAR  -->
+<div class="w3-top">
+  <div class="w3-bar w3-sand w3-card">
+
+    <!-- Logo -->
+    <a href="index.html" class="w3-bar-item w3-button w3-left" style="padding:6px 10px;">
+      <img src="e182b6bd-f54f-43d8-961f-a6fe7faa63ee.png" class="navbar-logo">
+    </a>
+
+    <!-- Menu mobile -->
+    <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right"
+       href="javascript:void(0)" onclick="myFunction()" style="padding:10px;">
+      <i class="fa fa-bars"></i>
+    </a>
+
+   
+    <div class="w3-right w3-hide-small">
+      <a href="index.html" class="w3-bar-item w3-button">Home</a>
+      <a href="prodotti.html" class="w3-bar-item w3-button">Prodotti e Servizi</a>
+      <a href="chisiamo.html" class="w3-bar-item w3-button">Chi Siamo</a>
+      <a href="contatti.html" class="w3-bar-item w3-button active">Contatti</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- MENU MOBILE -->
+<div id="navDemo" class="w3-bar-block w3-sand w3-hide w3-hide-large w3-hide-medium w3-top" style="margin-top:46px">
+  <a href="index.html" class="w3-bar-item w3-button">Home</a>
+  <a href="prodotti.html" class="w3-bar-item w3-button">Prodotti e Servizi</a>
+  <a href="chisiamo.html" class="w3-bar-item w3-button">Chi Siamo</a>
+  <a href="contatti.html" class="w3-bar-item w3-button">Contatti</a>
+</div>
+
+<!-- HEADER -->
+<header class="w3-container w3-center" style="padding-top:110px; padding-bottom:40px;">
+  <h2 class="w3-text-brown titolo-sezione">CONTATTACI</h2>
+  <p class="w3-large" style="max-width:800px; margin:auto;">
+    Vuoi una torta personalizzata o desideri informazioni sulle nostre creazioni?
+    Siamo sempre felici di aiutarti!
+  </p>
+</header>
+
+<!-- CONTATTI -->
+<div class="w3-container" style="max-width:1100px; margin:auto; padding-bottom:40px;">
+  <div class="w3-row-padding" style="display:flex; align-items:center;">
+
+   
+    <div class="w3-col m6" style="padding:20px;">
+      <h3 class="w3-text-brown titolo-sezione">DOVE SIAMO</h3>
+      <p><b>Via delle Rose, 15<br>San Lazzaro di Savena (BO)</b></p>
+
+      <h3 class="w3-text-brown titolo-sezione">ORARI DI APERTURA</h3>
+      <p>
+        Lunedì – Sabato: 8:00 – 19:30<br>
+        Domenica: 8:30 – 13:00
+      </p>
+
+      <h3 class="w3-text-brown titolo-sezione">CONTATTI</h3>
+      <p>
+        Telefono: <b>+39 051 123456</b><br>
+        Email: <b>info@dolceemozione.it</b>
+      </p>
+    </div>
+
+    <!-- immagine-->
+    <div class="w3-col m6 w3-center" style="padding:20px;">
+      <img src="fuori.png" 
+           class="w3-image w3-round-large" 
+           alt="Pasticceria Dolce Emozione"
+           style="width:100%; max-width:380px;">
+    </div>
+
+  </div>
+</div>
+
+<!-- ORDINI -->
+<div class="w3-container w3-sand" style="padding:50px 20px; margin-top:30px;">
+  <h3 class="w3-center w3-text-brown titolo-sezione">ORDINA LA TUA TORTA PERSONALIZZATA</h3>
+  <p class="w3-center" style="max-width:800px; margin:auto;">
+    Raccontaci la tua idea: realizzeremo un dolce perfetto per ogni tua occasione!
+  </p>
+
+  <div style="max-width:700px; margin:auto; margin-top:30px;">
+    <form class="w3-container w3-card w3-white w3-round-large" style="padding:20px;">
+      
+      <label>Nome</label>
+      <input class="w3-input w3-border w3-round" type="text">
+
+      <label>Email</label>
+      <input class="w3-input w3-border w3-round" type="email">
+
+      <label>Messaggio</label>
+      <textarea class="w3-input w3-border w3-round" style="height:130px;"></textarea>
+
+      <button class="w3-button w3-brown w3-round-large w3-margin-top">Invia</button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="w3-center w3-brown w3-padding-64">
+  <a href="#top" class="w3-button w3-light-grey">
+    <i class="fa fa-arrow-up w3-margin-right"></i>Torna su
+  </a>
+
+  <div class="w3-xlarge w3-section">
+    <i class="fa fa-facebook-official w3-hover-opacity"></i>
+    <i class="fa fa-instagram w3-hover-opacity"></i>
+    <i class="fa fa-snapchat w3-hover-opacity"></i>
+    <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+    <i class="fa fa-twitter w3-hover-opacity"></i>
+    <i class="fa fa-linkedin w3-hover-opacity"></i>
+  </div>
+</footer>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("navDemo");
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else {
+    x.className = x.className.replace(" w3-show", "");
+  }
+}
+</script>
+
+</body>
+</html>

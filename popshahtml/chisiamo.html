@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chi Siamo - Dolce Emozione</title>
+
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+
+    body,h1,h2,h3,h4,h5,h6 { font-family: "Lato", sans-serif; }
+    body, html { height: 100%; color: #777; line-height: 1.8; scroll-behavior: smooth; }
+
+    /*  NAVBAR */
+    .navbar-logo {
+      height: 32px;
+      width: 32px;
+      object-fit: contain;
+      vertical-align: middle;
+    }
+
+    .w3-bar .w3-button {
+      font-family: "Sofia", cursive !important;
+      font-size: 17px;
+      letter-spacing: 0.5px;
+      padding: 12px 16px !important;
+      position: relative;
+    }
+
+    .w3-bar .w3-button:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 4px;
+      width: 0%;
+      height: 2px;
+      background: brown;
+      transition: width 0.3s ease;
+    }
+
+    .w3-bar .w3-button:hover:after {
+      width: 100%;
+    }
+
+    .w3-bar .active:after {
+      width: 100%;
+    }
+    
+    .fancy-title {
+      font-family: "Sofia", cursive;
+      color: brown;
+      background-color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-align: center;
+      display: inline-block;
+      margin: 0 auto;
+    }
+
+    .section-title-container {
+      text-align: center;
+      margin-top: 60px;
+      margin-bottom: 10px;
+    }
+
+    .brown-text { color: brown; }
+
+    /* VALORI */
+    .value-card {
+      background: #fdf8f3;
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      color: brown;
+    }
+
+    .value-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+
+    .value-icon {
+      font-size: 50px;
+      margin-bottom: 10px;
+      color: brown;
+    }
+
+    .value-title {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      font-family: "Sofia", cursive;
+    }
+
+    .value-text {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!--vai su-->
+<a id="home"></a>
+
+<!-- NAVBAR -->
+<div class="w3-top">
+  <div class="w3-bar w3-sand w3-card">
+
+    <a href="index.html" class="w3-bar-item w3-button w3-left" style="padding:6px 10px;">
+      <img src="e182b6bd-f54f-43d8-961f-a6fe7faa63ee.png" class="navbar-logo">
+    </a>
+
+    <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right"
+       href="javascript:void(0)" onclick="myFunction()" title="Apri menu" style="padding:10px;">
+      <i class="fa fa-bars"></i>
+    </a>
+
+    <div class="w3-right w3-hide-small">
+      <a href="index.html" class="w3-bar-item w3-button">Home</a>
+      <a href="prodotti.html" class="w3-bar-item w3-button">Prodotti e Servizi</a>
+      <a href="chisiamo.html" class="w3-bar-item w3-button active">Chi Siamo</a>
+      <a href="contatti.html" class="w3-bar-item w3-button">Contatti</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- NAVBAR MOBILE -->
+<div id="navDemo" class="w3-bar-block w3-sand w3-hide w3-hide-large w3-hide-medium w3-top" style="margin-top:46px">
+  <a href="index.html" class="w3-bar-item w3-button">Home</a>
+  <a href="prodotti.html" class="w3-bar-item w3-button">Prodotti e Servizi</a>
+  <a href="chisiamo.html" class="w3-bar-item w3-button">Chi Siamo</a>
+  <a href="contatti.html" class="w3-bar-item w3-button">Contatti</a>
+</div>
+
+
+
+<!--CONTENUTO  -->
+
+<div class="w3-content" style="max-width:1100px">
+
+  <div class="section-title-container">
+    <h1 class="fancy-title">Chi Siamo</h1>
+  </div>
+
+  <h5 class="w3-center brown-text">La nostra storia, la nostra passione</h5>
+
+  <div class="w3-row w3-padding-64" id="about">
+
+    <div class="w3-col m6 w3-padding-large">
+      <img src="chisiamo.png" class="w3-round w3-image w3-opacity-min"
+           alt="Dolce Emozione"
+           style="width:100%; max-width:500px; display:block; margin:auto;">
+    </div>
+
+    <div class="w3-col m6 w3-padding-large brown-text">
+      <p class="w3-large brown-text">
+        “Dolce Emozione” nasce dal sogno e dalla passione di Elena Bianchi,
+        giovane pasticcera bolognese che fin da bambina amava impastare,
+        decorare e regalare dolci sorrisi.
+        Dopo anni di formazione nelle migliori scuole italiane e in celebri laboratori artigianali,
+        Elena apre nel 2022 la sua pasticceria a San Lazzaro di Savena (BO).
+        L'obiettivo è da sempre quello di creare un luogo dove profumi, ricordi e tradizione
+        si fondono in un’unica emozione.
+      </p>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="section-title-container">
+    <h2 class="fancy-title">La nostra filosofia</h2>
+  </div>
+
+  <p class="w3-center brown-text" style="max-width:850px; margin:auto;">
+    In un mondo sempre più veloce, noi scegliamo di prenderci il tempo necessario:
+    tempo per selezionare le migliori materie prime, tempo per impastare a mano,
+    tempo per curare ogni dettaglio...
+  </p>
+
+  <div class="w3-center">
+    <img src="questo.png"
+         style="width:100%; max-width:1000px;"
+         class="w3-margin-top w3-round-large">
+  </div>
+
+  <hr style="margin-top:40px;">
+
+
+  <!-- i valori -->
+  <div class="section-title-container">
+    <h2 class="fancy-title">I nostri valori</h2>
+  </div>
+
+  <div class="w3-row-padding w3-center" style="margin-top:20px; margin-bottom:60px;">
+
+    <div class="w3-third">
+      <div class="value-card">
+        <i class="fa fa-star value-icon"></i>
+        <div class="value-title">Qualità artigianale</div>
+        <p class="value-text">
+          Ingredienti selezionati e lavorazioni tradizionali
+          per garantire un gusto autentico e inconfondibile.
+        </p>
+      </div>
+    </div>
+
+    <div class="w3-third">
+      <div class="value-card">
+        <i class="fa fa-heart value-icon"></i>
+        <div class="value-title">Tradizione & Innovazione</div>
+        <p class="value-text">
+          Rispettiamo le ricette classiche, arricchendole con creatività
+          per offrirti dolci unici.
+        </p>
+      </div>
+    </div>
+
+    <div class="w3-third">
+      <div class="value-card">
+        <i class="fa fa-smile-o value-icon"></i>
+        <div class="value-title">Esperienza emotiva</div>
+        <p class="value-text">
+          Ogni dolce nasce con l’obiettivo di emozionare e trasformare
+          i momenti speciali in ricordi preziosi.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+
+</div>
+
+
+<!-- FOOTER -->
+<footer class="w3-center w3-brown w3-padding-64">
+
+  <a href="#home" class="w3-button w3-light-grey">
+    <i class="fa fa-arrow-up w3-margin-right"></i>Torna su
+  </a>
+
+  <div class="w3-xlarge w3-section">
+    <i class="fa fa-facebook-official w3-hover-opacity"></i>
+    <i class="fa fa-instagram w3-hover-opacity"></i>
+    <i class="fa fa-snapchat w3-hover-opacity"></i>
+    <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+    <i class="fa fa-twitter w3-hover-opacity"></i>
+    <i class="fa fa-linkedin w3-hover-opacity"></i>
+  </div>
+
+</footer>
+
+
+<script>
+function myFunction(){
+  var x=document.getElementById("navDemo");
+  if(x.className.indexOf("w3-show")==-1){ x.className+=" w3-show"; }
+  else{ x.className=x.className.replace(" w3-show", ""); }
+}
+</script>
+
+</body>
+</html>
